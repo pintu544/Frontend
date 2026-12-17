@@ -10,7 +10,7 @@ function Footer() {
     <footer className='footer'>
       {/* <div className='footer__container'> */}
         <p className='footer__copyright'>
-          © {new Date().getFullYear()} pintu | news API
+          © {new Date().getFullYear()} maintainer | news API
         </p>
         <div className='footer__content-container'>
           <ul className='footer__content footer__links'>

@@ -73,7 +73,7 @@ const Header = (props) => {
               className={`header__logout
                 ${navigationLink('header__logout_dark')}`}
             >
-              {`${isNavOpen ? 'Sign out' : (currentUser.name = 'pintu')}`}
+              {`${isNavOpen ? 'Sign out' : (currentUser.name = 'maintainer')}`}
             </button>
           ) : (
             <button
