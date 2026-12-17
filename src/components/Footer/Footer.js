@@ -36,7 +36,7 @@ function Footer() {
           <ul className='footer__content footer__icons'>
             <li>
               <a
-                href='https://github.com/pintu/'
+                href='https://github.com/pintu544/'
                 target='_blank'
                 rel='noreferrer'
               >
